@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "test-custom-node-eliteprox"
+description = "Build Live AI Video with ComfyUI"
+version = "0.1.4"
+license = { file = "LICENSE" }
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
+
+[project.urls]
+repository = "https://github.com/eliteprox/test-custom-node"
+
+[tool.comfy]
+PublisherId = "eliteprox"
+DisplayName = "Test Custom Node"
+Icon = "https://registry.comfy.org/_next/static/media/logo_blue.9ac227d3.png"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
