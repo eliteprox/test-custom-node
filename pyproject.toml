@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "test-custom-node-eliteprox"
-description = "Build Live AI Video with ComfyUI"
-version = "0.1.4"
+description = "Test Custom Node - Sample Node for testing the publish-node-action"
+version = "0.1.5"
 license = { file = "LICENSE" }
 
 [project.optional-dependencies]
