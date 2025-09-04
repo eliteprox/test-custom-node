@@ -12,7 +12,7 @@ license = { file = "LICENSE" }
 dev = ["pytest", "pytest-cov"]
 
 [project.urls]
-repository = "https://github.com/eliteprox/test-custom-node"
+Repository = "https://github.com/eliteprox/test-custom-node"
 
 [tool.comfy]
 PublisherId = "eliteprox"
