@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "test-custom-node-eliteprox"
 description = "Test Custom Node - Sample Node for testing the publish-node-action"
-version = "0.1.5"
+version = "0.1.6"
 license = { file = "LICENSE" }
 
 [project.optional-dependencies]
